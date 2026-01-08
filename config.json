@@ -1,0 +1,18 @@
+{
+    "version": "1.0.0",
+    "cache_enabled": true,
+    "performance_mode": false,
+    "medical_mode": true,
+    "strain_database": "medical_strains.json",
+    "export_formats": ["FASTA", "GenBank", "JSON", "CSV", "XML", "VCF"],
+    "visualization": {
+        "default_color_scheme": "medical",
+        "max_sequence_length": 50000,
+        "performance_mode_length": 10000
+    },
+    "security": {
+        "biosafety_level": "BSL-2",
+        "data_encryption": false,
+        "audit_logging": true
+    }
+}

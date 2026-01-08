@@ -1,0 +1,16 @@
+# Advanced Genome Viewer Requirements
+numpy>=1.24.0
+pandas>=2.0.0
+biopython>=1.81
+plotly>=5.15.0
+customtkinter>=5.2.0
+Pillow>=10.0.0
+kaleido>=0.2.1
+scipy>=1.10.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scikit-learn>=1.3.0
+openpyxl>=3.1.0
+lxml>=4.9.0
+requests>=2.31.0
+tqdm>=4.65.0

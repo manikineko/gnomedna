@@ -1,0 +1,23 @@
+# MyHeritage DNA Test Data
+# Educational test file for MyHeritage DNA loading
+rsid,chromosome,position,result
+rs1,1,10000,AA
+rs2,1,20000,AT
+rs3,2,30000,GG
+rs4,2,40000,CC
+rs5,3,50000,TT
+rs6,3,60000,AG
+rs7,4,70000,CT
+rs8,4,80000,GA
+rs9,5,90000,TC
+rs10,5,100000,AC
+rs11,6,110000,GT
+rs12,6,120000,CA
+rs13,7,130000,TG
+rs14,7,140000,GC
+rs15,8,150000,AT
+rs16,8,160000,CG
+rs17,9,170000,TA
+rs18,9,180000,GC
+rs19,10,190000,AG
+rs20,10,200000,CT

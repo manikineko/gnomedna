@@ -1,0 +1,424 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Application specific
+cache/
+exports/
+reports/
+logs/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.html
+*.csv
+*.json
+*.xml
+*.fasta
+*.fa
+*.gb
+*.gbk
+*.vcf
+*.bed
+*.gff
+*.txt
+*.md
+!README.md
+!LICENSE
+!DISCLAIMER.md
+!requirements.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+*.atom/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Config files with sensitive data
+config_local.json
+secrets.json
+credentials.json
+
+# Test files
+test_*.py
+*_test.py
+test_data/
+test_output/
+
+# Documentation build
+docs/build/
+docs/_build/
+
+# Performance logs
+performance_*.log
+benchmark_*.json
+
+# User data
+user_data/
+user_settings/
+user_preferences.json
+
+# Export directories
+export_*/
+reports_*/
+cache_*/
+
+# Temporary HTML files for web viewer
+dna_viewer_*.html
+web_viewer_*.html
+
+# Generated charts and images
+composition_chart_*.png
+visualization_*.png
+chart_*.png
+
+# Medical reports (generated)
+medical_report_*.pdf
+report_*.pdf
+patient_report_*.pdf
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Lock files
+*.lock
+*.pid
+
+# Profiling data
+*.prof
+*.profile
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# pytest
+.pytest_cache/
+test_*.py
+*_test.py
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# flake8
+.flake8
+.tox/
+
+# Black
+.black
+
+# isort
+.isort.cfg
+
+# pre-commit
+.pre-commit-config.yaml
+
+# DNA PRIVACY PROTECTION - NEVER UPLOAD PERSONAL DNA DATA
+# =========================================================
+# CRITICAL: All personal DNA and genetic data files must be excluded
+# MyHeritage, 23andMe, AncestryDNA, or any personal genetic data
+personal_dna/
+myheritage_data/
+23andme_data/
+ancestry_data/
+familytreedna_data/
+livingdna_data/
+genographic_data/
+helix_data/
+vitagene_data/
+tellmegen_data/
+counsyl_data/
+invitae_data/
+color_data/
+promethease_data/
+geno2mpo_data/
+snpedia_data/
+*.dna
+*.genetic
+*.genome
+*.personal
+*.myheritage
+*.23andme
+*.ancestry
+*.ftdna
+*.familytreedna
+*.livingdna
+*.genographic
+*.helix
+*.vitagene
+*.tellmegen
+*.counsyl
+*.invitae
+*.color
+*.promethease
+*.geno2mpo
+*.snpedia
+
+# Personal genetic reports and analysis
+personal_genetic_report_*
+myheritage_report_*
+23andme_report_*
+ancestry_report_*
+family_dna_report_*
+genetic_analysis_*
+dna_analysis_*
+personal_genomics_*
+raw_data_*
+genetic_data_*
+my_raw_data_*
+ancestry_raw_data_*
+
+# Any files containing personal genetic information
+*personal*
+*private*
+*confidential*
+*sensitive*
+*genetic_privacy*
+*dna_privacy*
+*my_dna*
+*my_genome*
+*my_genetics*
+*family_genetics*
+*personal_genetics*
+
+# Temporary files that might contain DNA data
+temp_dna_*
+tmp_genetic_*
+temp_genome_*
+personal_temp_*
+genetic_temp_*
+
+# Backup files that might contain DNA data
+*dna_backup*
+*genetic_backup*
+*genome_backup*
+*personal_backup*
+*myheritage_backup*
+*23andme_backup*
+*ancestry_backup*
+
+# Export files that might contain personal DNA data
+personal_export_*
+genetic_export_*
+dna_export_*
+genome_export_*
+myheritage_export_*
+23andme_export_*
+ancestry_export_*
+
+# Log files that might contain DNA data
+*dna_log*
+*genetic_log*
+*genome_log*
+*personal_log*
+*privacy_log*
+
+# Cache files that might contain DNA data
+*dna_cache*
+*genetic_cache*
+*genome_cache*
+*personal_cache*
+
+# Session files that might contain DNA data
+*dna_session*
+*genetic_session*
+*genome_session*
+*personal_session*
+
+# Any files with DNA or genetic keywords
+*dna*
+*genetic*
+*genome*
+*myheritage*
+*23andme*
+*ancestry*
+*familydna*
+*personal_genetics*
+*my_genetics*
+*family_genetics*
+
+# EXCEPTIONS: Only allow these specific files
+!README.md
+!LICENSE
+!DISCLAIMER.md
+!requirements.txt
+!advanced_genome_viewer.py
+!accurate_genetic_database.py
+!medical_genome_database.py
+!immunology_database.py
+!mmorpg_helper_functions.py
+!robust_error_handler.py
+!medical_report_generator.py
+!app_exporter.py
+!genome_viewer.sh
+!config.json
+
+# Educational databases only (no personal data)
+!educational_*
+!demo_*
+!example_*
+!sample_*
+!test_*
+
+# PRIVACY WARNING: This .gitignore is designed to protect personal DNA data
+# Any personal genetic data files should be kept private and never uploaded
+# Always verify no personal DNA data is committed to version control
+
+# EXCEPTIONS: Privacy and security files
+!PRIVACY_PROTECTION.md
+!SECURITY.md
